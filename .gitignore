@@ -1,0 +1,33 @@
+# Public source and project metadata
+/*
+!/.gitattributes
+!/.gitignore
+!/LICENSE
+!/LICENSES/
+!/README.md
+!/src/
+
+# Gradle build and wrapper
+!/build.gradle
+!/settings.gradle
+!/gradlew
+!/gradlew.bat
+!/gradle/
+
+# Local files inside source directories
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.log
+.DS_Store
+sc_global.ini
+/src/**/*.md
+coolbot.cfg
+.guild-ai-key*
+*.class
+*.jar
+!/gradle/wrapper/gradle-wrapper.jar
